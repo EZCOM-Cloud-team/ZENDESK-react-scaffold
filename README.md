@@ -10,7 +10,7 @@
 
 ### Dependencies
 
-- [Node.js](https://nodejs.org/en/) >= 18.12.1
+- [Node.js](https://nodejs.org/en/) >= 22.23.5
 - [Ruby](https://www.ruby-lang.org/) = 2.6.x
 
 ### Setup
